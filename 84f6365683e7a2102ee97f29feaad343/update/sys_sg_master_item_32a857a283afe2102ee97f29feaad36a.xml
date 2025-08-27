@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item">
+    <sys_sg_master_item action="INSERT_OR_UPDATE">
+        <condition_order/>
+        <datasource_table>x_1503924_acp_acp</datasource_table>
+        <datasource_table_condition/>
+        <embedded_screen display_value="ACP Form Screen">b0a73e9683e7a2102ee97f29feaad336</embedded_screen>
+        <item_view/>
+        <name>ACP Tickets - List item config</name>
+        <sys_class_name>sys_sg_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 06:41:12</sys_created_on>
+        <sys_id>32a857a283afe2102ee97f29feaad36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ACP Tickets - List item config</sys_name>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_update_name>sys_sg_master_item_32a857a283afe2102ee97f29feaad36a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 06:41:12</sys_updated_on>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="ACP Detail Screen View Config">7ca73e9683e7a2102ee97f29feaad310</view_config>
+    </sys_sg_master_item>
+</record_update>

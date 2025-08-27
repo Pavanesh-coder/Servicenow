@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_tab_map">
+    <sys_sg_navigation_tab_map action="DELETE">
+        <navigation display_value="Mobile Agent">679d4f0653d033002d96ddeeff7b1279</navigation>
+        <navigation_tab display_value="ACP">e8a73a9683e7a2102ee97f29feaad335</navigation_tab>
+        <order>400</order>
+        <sys_class_name>sys_sg_navigation_tab_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 09:38:24</sys_created_on>
+        <sys_id>05a73e9683e7a2102ee97f29feaad371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_update_name>sys_sg_navigation_tab_map_05a73e9683e7a2102ee97f29feaad371</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 09:38:24</sys_updated_on>
+    </sys_sg_navigation_tab_map>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ACP">84f6365683e7a2102ee97f29feaad343</application>
+        <file_path/>
+        <instance_id>f99dccc03b3c6e9016e44a8aa4e45af5</instance_id>
+        <instance_name>dev315469</instance_name>
+        <name>sys_sg_navigation_tab_map_05a73e9683e7a2102ee97f29feaad371</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_tab_map"><sys_sg_navigation_tab_map action="INSERT_OR_UPDATE"><navigation display_value="Mobile Agent">679d4f0653d033002d96ddeeff7b1279</navigation><navigation_tab display_value="ACP">e8a73a9683e7a2102ee97f29feaad335</navigation_tab><order>400</order><sys_class_name>sys_sg_navigation_tab_map</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-26 09:38:24</sys_created_on><sys_id>05a73e9683e7a2102ee97f29feaad371</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package><sys_policy/><sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope><sys_update_name>sys_sg_navigation_tab_map_05a73e9683e7a2102ee97f29feaad371</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-26 09:38:24</sys_updated_on></sys_sg_navigation_tab_map></record_update>]]></payload>
+        <payload_hash>1943594008</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>40f6365683e7a2102ee97f29feaad347</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 09:38:25</sys_created_on>
+        <sys_id>c5a73e9683e7a2102ee97f29feaad375</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198e5be36b50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 09:38:25</sys_updated_on>
+        <type>Navigation Tab Map</type>
+        <update_guid>c9a73e9633e7a210b6b0bf6e889a6f74</update_guid>
+        <update_guid_history>c9a73e9633e7a210b6b0bf6e889a6f74:1943594008</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 08:08:17</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_navigation_tab_map">sys_sg_navigation_tab_map</sys_db_object>
+        <sys_id>1648fa01f4ab474082b2398d806e5900</sys_id>
+        <sys_metadata>05a73e9683e7a2102ee97f29feaad371</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_scope_delete display_value="">16b3f1db8c724eb5a5a475d21f61ced1</sys_scope_delete>
+        <sys_update_name>sys_sg_navigation_tab_map_05a73e9683e7a2102ee97f29feaad371</sys_update_name>
+        <sys_update_version display_value="sys_sg_navigation_tab_map_05a73e9683e7a2102ee97f29feaad371">c5a73e9683e7a2102ee97f29feaad375</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 08:08:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

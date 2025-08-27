@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_list_screen">
+    <sys_sg_list_screen action="DELETE">
+        <available_offline>true</available_offline>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>on_demand</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon/>
+        <name>Survey </name>
+        <parameter_screen/>
+        <roles_override/>
+        <sys_class_name>sys_sg_list_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 12:21:27</sys_created_on>
+        <sys_id>1dfcdf5683aba2102ee97f29feaad34c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Survey </sys_name>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_update_name>sys_sg_list_screen_1dfcdf5683aba2102ee97f29feaad34c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 12:22:33</sys_updated_on>
+    </sys_sg_list_screen>
+    <sys_translated_text action="DELETE" query="documentkey=1dfcdf5683aba2102ee97f29feaad34c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ACP">84f6365683e7a2102ee97f29feaad343</application>
+        <file_path/>
+        <instance_id>f99dccc03b3c6e9016e44a8aa4e45af5</instance_id>
+        <instance_name>dev315469</instance_name>
+        <name>sys_sg_list_screen_1dfcdf5683aba2102ee97f29feaad34c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_list_screen"><sys_sg_list_screen action="INSERT_OR_UPDATE"><available_offline>true</available_offline><description/><dynamic_prefetch_count/><empty_state/><fetch_type>on_demand</fetch_type><filter/><hide_filters>false</hide_filters><hide_screen_name>false</hide_screen_name><icon/><name>Survey </name><parameter_screen/><roles_override/><sys_class_name>sys_sg_list_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-26 12:21:27</sys_created_on><sys_id>1dfcdf5683aba2102ee97f29feaad34c</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Survey </sys_name><sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package><sys_policy/><sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope><sys_update_name>sys_sg_list_screen_1dfcdf5683aba2102ee97f29feaad34c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-26 12:22:33</sys_updated_on></sys_sg_list_screen><sys_translated_text action="delete_multiple" query="documentkey=1dfcdf5683aba2102ee97f29feaad34c"/></record_update>]]></payload>
+        <payload_hash>1571139706</payload_hash>
+        <record_name>Survey </record_name>
+        <reverted_from/>
+        <source>40f6365683e7a2102ee97f29feaad347</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 12:22:34</sys_created_on>
+        <sys_id>2d3ddf5683aba2102ee97f29feaad3a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198e6547f310000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 12:22:34</sys_updated_on>
+        <type>List screen</type>
+        <update_guid>613ddf5689aba21080ef68ec83ca6da1</update_guid>
+        <update_guid_history>613ddf5689aba21080ef68ec83ca6da1:1571139706,d5fcdf56a2aba210f27ad3486fbb3b4f:613027401</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 06:50:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_list_screen">sys_sg_list_screen</sys_db_object>
+        <sys_id>81db422c2c5c4c0f92b7f52af0fb5511</sys_id>
+        <sys_metadata>1dfcdf5683aba2102ee97f29feaad34c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Survey </sys_name>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_scope_delete display_value="">16b3f1db8c724eb5a5a475d21f61ced1</sys_scope_delete>
+        <sys_update_name>sys_sg_list_screen_1dfcdf5683aba2102ee97f29feaad34c</sys_update_name>
+        <sys_update_version display_value="sys_sg_list_screen_1dfcdf5683aba2102ee97f29feaad34c">2d3ddf5683aba2102ee97f29feaad3a1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 06:50:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

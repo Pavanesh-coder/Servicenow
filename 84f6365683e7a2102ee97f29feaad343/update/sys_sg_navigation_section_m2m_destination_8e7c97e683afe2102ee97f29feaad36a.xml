@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_section_m2m_destination">
+    <sys_sg_navigation_section_m2m_destination action="INSERT_OR_UPDATE">
+        <navigation_section display_value="ACP Survey">342c53a683afe2102ee97f29feaad381</navigation_section>
+        <navigation_section_destination display_value="My Assessments and Surveys">2e231e3d53b10110738dddeeff7b1206</navigation_section_destination>
+        <order/>
+        <sys_class_name>sys_sg_navigation_section_m2m_destination</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-27 06:57:48</sys_created_on>
+        <sys_id>8e7c97e683afe2102ee97f29feaad36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ACP" source="x_1503924_acp">84f6365683e7a2102ee97f29feaad343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ACP">84f6365683e7a2102ee97f29feaad343</sys_scope>
+        <sys_update_name>sys_sg_navigation_section_m2m_destination_8e7c97e683afe2102ee97f29feaad36a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-27 06:57:48</sys_updated_on>
+    </sys_sg_navigation_section_m2m_destination>
+</record_update>
